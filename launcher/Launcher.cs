@@ -85,7 +85,7 @@ sealed class Werk
 
     WebResponse Hole(string url, bool roh)
     {
-        for (int i = 0; i < 6; i++) { var a = (HttpWebResponse)Frage(url, roh).GetResponse(); int c = (int)a.StatusCode; if (c < 300 || c >= 400) return a; string ziel = new Uri(new Uri(url), a.Headers["Location"]).ToString(); a.Close(); if (!ziel.StartsWith("https://")) throw new Exception("Unsichere Weiterleitung."); url = ziel; } throw new Exception("Zu viele Weiterleitungen.");
+        for (int i = 0; i < 6; i++) { var a = (HttpWebResponse)Frage(url, roh).GetResponse(); int c = (int)a.StatusCode; if (c < 300 || c >= 400) return a; string ziel = new Uri(new Uri(url), a.Headers["Location"]).AbsoluteUri; a.Close(); if (!ziel.StartsWith("https://")) throw new Exception("Unsichere Weiterleitung."); url = ziel; } throw new Exception("Zu viele Weiterleitungen.");
     }
 
     Stream Oeffne(string name)
