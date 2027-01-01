@@ -1,12 +1,12 @@
 # SCHATTENFELS
 
-Ein düsterer Retro-Shooter im Herbst 1943: zehn Level, vom Kerker der Burg Schattenfels bis zum Eisengrafen.
+Ein düsterer Retro-Shooter im Herbst 1943: elf Level, vom Kerker der Burg Schattenfels bis zum Eisengrafen.
 
 ## Installieren
 
 1. [**SCHATTENFELS_Launcher.exe** herunterladen](https://github.com/WeeDy59/schattenfels-spiel/releases/download/spiel/SCHATTENFELS_Launcher.exe)
 2. In einen eigenen, leeren Ordner legen, zum Beispiel `D:\Spiele\SCHATTENFELS`
-3. Starten. Der Launcher lädt das Spiel (rund 550 MB) in den Unterordner `Spiel` und hält es ab dann aktuell.
+3. Starten. Der Launcher lädt das Spiel (rund 580 MB) in den Unterordner `Spiel` und hält es ab dann aktuell.
 
 Windows kann beim ersten Start warnen, weil der Launcher nicht signiert ist.
 Spielstände liegen in `Spiel\Saves`. Der Launcher fasst sie nie an.
